@@ -16,3 +16,9 @@ To look at it locally, open `en/index.html` in a browser; all links are relative
 
 Page counts: GoatCounter (draftline.goatcounter.com), without cookies; the script tag is in each page's `<head>`
 (not in the root redirect or the 404 page). The About pages say so.
+
+Search engines: every page has an absolute `canonical`, `hreflang` links to both languages and `x-default` (the
+language chooser), and Open Graph tags with a 1200×630 preview image (`assets/img/og-da.jpg`, `og-en.jpg`).
+`sitemap.xml` lists the ten pages with their language alternates; GitHub Pages can't serve a robots.txt at the
+host root, so submit the sitemap in Google Search Console (a URL-prefix property for this address). Update
+`lastmod` in the sitemap when pages change.
