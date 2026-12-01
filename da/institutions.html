@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For institutioner · Draftline</title>
+<meta name="description" content="Hvordan Draftline kører, hvor data ligger, og hvilken AI-tjeneste eleverne og de studerende bruger.">
+<link rel="alternate" hreflang="da" href="institutions.html">
+<link rel="alternate" hreflang="en" href="../en/institutions.html">
+<link rel="icon" href="../assets/img/icon-192.png" type="image/png">
+<link rel="stylesheet" href="../assets/site.css">
+<!-- GoatCounter (cookieless page counts) goes here once the account exists:
+<script data-goatcounter="https://CODE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script> -->
+</head>
+<body class="home">
+<a class="skip" href="#main">Gå til indholdet</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Draftline, forside"><img src="../assets/img/icon-192.png" alt="" width="30" height="30">Draftline</a>
+    <nav class="site-nav" aria-label="Hovedmenu">
+      <a href="teachers.html">For undervisere</a>
+      <a href="institutions.html" aria-current="page">For institutioner</a>
+      <a href="principles.html">Principper</a>
+      <a href="about.html">Om</a>
+      <span class="lang"><a href="../en/institutions.html" hreflang="en" lang="en">English</a></span>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero sub">
+  <div class="wrap">
+    <p class="eyebrow">For institutioner</p>
+    <h1>Kører, hvor I bestemmer</h1>
+    <p class="lead">Hvad der skal til for at køre Draftline, hvor data ligger, og hvilken AI eleverne og de studerende bruger. For skoler og universiteter.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="ways">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Sådan kan det køre</p>
+      <h2 id="ways">På jeres egne maskiner</h2>
+    </div>
+    <div class="three">
+      <div class="card"><span class="tag">Nu</span><h3>Appen på en lærers computer</h3><p>Til Mac og Windows. Elever på samme netværk kobler direkte på, og data bliver i lokalet; kun spørgsmål til en AI-tjeneste i skyen går ud. Til elever andre steder kan appen åbne et midlertidigt link på internettet. Den kører, mens computeren er tændt.</p></div>
+      <div class="card"><span class="tag">Nu</span><h3>Institutionens egen server</h3><p>Eleverne kan skrive, når lærerens computer er slukket. Appen viser serverens koder og dashboard, opdaterer serveren og kopierer dens backup.</p></div>
+      <div class="card"><span class="tag later">På vej</span><h3>En webudgave</h3><p>Draftline på nettet, så en lærer kan gå i gang uden at installere noget.</p></div>
+    </div>
+    <p class="source">En elev, der skriver alene, bruger appen på sin egen computer og sender læreren et feedback-link.</p>
+  </div>
+</section>
+
+<section class="section sand" aria-labelledby="data">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Data</p>
+      <h2 id="data">Hvor data ligger</h2>
+    </div>
+    <div class="prose">
+      <div class="table-scroll">
+      <table>
+        <thead><tr><th scope="col">Hvor</th><th scope="col">Hvad</th></tr></thead>
+        <tbody>
+          <tr><td>Den computer eller server, Draftline kører på</td><td>Alt: teksterne, skriveprocessen, AI-samtalerne, diskussionerne, og lyd- og videokommentarer, hvis eleverne vælger at optage dem.</td></tr>
+          <tr><td>AI-tjenesten, hver gang en elev spørger</td><td>Udkastet, planen og de åbne diskussioner, og spørgsmålet.</td></tr>
+          <tr><td>Cloudflare, kun med appens link på internettet</td><td>Trafikken går gennem Cloudflares netværk.</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <ul class="ticks">
+        <li>Databasen kopieres hvert kvarter til en mappe, du vælger.</li>
+        <li>En gruppe kan eksporteres i sin helhed (JSON og CSV) til analyse, og den kan slettes.</li>
+        <li>En deltager, der trækker sig, kan fjernes: deres registrerede data slettes, og den tekst, de skrev, bliver i dokumentet som gruppens arbejde, uden at være knyttet til dem.</li>
+        <li>Eleverne ser, hvad der registreres, og siger ja, før de går ind, og de kan deltage under en deltagerkode.</li>
+      </ul>
+      <p class="note"><strong>Ingen godkendelse påstået:</strong> vi påstår ikke, at Draftline er godkendt til jeres data. Afklar det med jeres databeskyttelsesrådgiver. Vi hjælper gerne med at beskrive, hvor data går hen.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="ai">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">AI-tjenesten</p>
+      <h2 id="ai">I vælger, hvem der svarer</h2>
+      <p>Én eller flere. Er der flere, vælger eleverne, hvilken der svarer, og hvert svar gemmer, hvilken model der gav det.</p>
+    </div>
+    <ul class="rows">
+      <li><span class="n">1</span><b>Claude</b><span class="d">Anthropic.</span></li>
+      <li><span class="n">2</span><b>Mistral</b><span class="d">En fransk tjeneste, der behandler data i EU.</span></li>
+      <li><span class="n">3</span><b>Azure OpenAI</b><span class="d">Under institutionens aftale med Microsoft.</span></li>
+      <li><span class="n">4</span><b>En lokal model</b><span class="d">Gennem Ollama, på Draftline-computeren. Intet forlader den.</span></li>
+      <li><span class="n">5</span><b>En anden tjeneste</b><span class="d">En OpenAI-kompatibel tjeneste, fx en model, institutionen selv kører.</span></li>
+      <li><span class="n">6</span><b>Ingen</b><span class="d">Simulerede svar, der er mærket som sådan.</span></li>
+    </ul>
+    <p class="callout"><strong>Feedback, aldrig bedømmelse:</strong> AI'en giver feedback, når den bliver spurgt, og den får ikke procesdata. <a href="principles.html" style="color: inherit">Læs principperne →</a></p>
+  </div>
+</section>
+
+<section class="section ask" id="ask" aria-labelledby="ask-h">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Det beder vi om</p>
+      <h2 id="ask-h">To ting, hvis det giver mening for jer</h2>
+      <p>Vi vil gerne høre, hvordan jeres elever og studerende skriver, alene og sammen, og hvad lærere og vejledere kan se af det i dag.</p>
+    </div>
+    <div class="three">
+      <div class="card"><h3>Nu</h3><p>En halv times samtale med to eller tre ledere eller lærere, hvor eleverne eller de studerende skriver meget, alene og sammen.</p></div>
+      <div class="card"><h3>Måske senere</h3><p>At prøve Draftline med et hold, hvis samtalen viser, at det kan bruges hos jer. Vi hjælper med at sætte det op.</p></div>
+    </div>
+    <div class="actions">
+      <a class="button" href="mailto:jdavidsen@ikk.aau.dk">Skriv til os</a>
+      <a href="mailto:jdavidsen@ikk.aau.dk">jdavidsen@ikk.aau.dk</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Jacob Davidsen · Institut for Kommunikation og Psykologi, Aalborg Universitet</p>
+    <p>Skærmbilleder fra en demogruppe med opdigtede navne og indhold. Siden sætter ingen cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

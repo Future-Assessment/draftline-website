@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Draftline</title>
+<meta name="description" content="Draftline is a writing tool for student groups that keeps a record of how a shared text is written. Dansk og English.">
+<link rel="alternate" hreflang="en" href="en/index.html">
+<link rel="alternate" hreflang="da" href="da/index.html">
+<link rel="alternate" hreflang="x-default" href="en/index.html">
+<link rel="icon" href="assets/img/icon-192.png" type="image/png">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+  // Danish browsers go to the Danish pages, everyone else to the English ones.
+  (function () {
+    var langs = navigator.languages || [navigator.language || ""];
+    var first = langs.filter(function (l) { return /^(da|en)\b/i.test(l); })[0] || "en";
+    location.replace(/^da/i.test(first) ? "da/index.html" : "en/index.html");
+  })();
+</script>
+</head>
+<body>
+<main class="chooser">
+  <div>
+    <img src="assets/img/icon-192.png" alt="" width="64" height="64" style="margin: 0 auto 12px; border-radius: 12px;">
+    <h1>Draftline</h1>
+    <div class="links">
+      <a class="button" href="da/index.html" hreflang="da" lang="da">Dansk</a>
+      <a class="button" href="en/index.html" hreflang="en" lang="en">English</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>
