@@ -22,3 +22,6 @@ language chooser), and Open Graph tags with a 1200×630 preview image (`assets/i
 `sitemap.xml` lists the ten pages with their language alternates; GitHub Pages can't serve a robots.txt at the
 host root, so submit the sitemap in Google Search Console (a URL-prefix property for this address). Update
 `lastmod` in the sitemap when pages change.
+
+Caching: GitHub Pages lets browsers keep files for 10 minutes, so the pages load `site.css` and the scripts with
+`?v=…`. Change that value in every page (search for `?v=`) whenever the CSS or a script changes.
