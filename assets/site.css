@@ -27,16 +27,15 @@
   --shadow: 0 2px 4px rgba(30, 39, 52, .06), 0 22px 54px rgba(30, 39, 52, .16);
   --serif: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  color-scheme: light dark;
+  color-scheme: light;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #161C25; --sand: #1C2430; --surface: #212A36; --ink: #ECE7DD; --muted: #A3AAB4; --line: #333D4A;
-    --accent: #F0A060; --accent-ink: #1E2734; --accent-soft: rgba(240, 160, 96, .14);
-    --navy: #0F141B; --navy-ink: #F3EFE7; --navy-muted: #C9CFD7; --navy-accent: #F0A060;
-    --paste: #E7B04A; --ai: #A690F2; --typed: #6B7784;
-    --shadow: 0 2px 4px rgba(0, 0, 0, .3), 0 22px 54px rgba(0, 0, 0, .45);
-  }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #161C25; --sand: #1C2430; --surface: #212A36; --ink: #ECE7DD; --muted: #A3AAB4; --line: #333D4A;
+  --accent: #F0A060; --accent-ink: #1E2734; --accent-soft: rgba(240, 160, 96, .14);
+  --navy: #0F141B; --navy-ink: #F3EFE7; --navy-muted: #C9CFD7; --navy-accent: #F0A060;
+  --paste: #E7B04A; --ai: #A690F2; --typed: #6B7784;
+  --shadow: 0 2px 4px rgba(0, 0, 0, .3), 0 22px 54px rgba(0, 0, 0, .45);
 }
 
 * { box-sizing: border-box; }
@@ -290,3 +289,13 @@ th { font-weight: 700; border-bottom: 2px solid var(--ink); }
 .apply-alt { color: var(--navy-muted); font-size: .92rem; margin: 0; }
 .ask .apply-done a, .ask .apply-alt a { color: var(--navy-ink); }
 @media (max-width: 700px) { .field-row { grid-template-columns: minmax(0, 1fr); } }
+
+/* Theme button (assets/theme.js): light by default, dark when chosen */
+.theme-toggle { display: inline-grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: var(--ink); cursor: pointer; }
+.theme-toggle:hover { border-color: var(--ink); }
+.theme-toggle svg { width: 18px; height: 18px; }
+.theme-toggle .moon { display: block; } .theme-toggle .sun { display: none; }
+:root[data-theme="dark"] .theme-toggle .moon { display: none; }
+:root[data-theme="dark"] .theme-toggle .sun { display: block; }
+.home .theme-toggle { color: var(--navy-ink); border-color: rgba(255,255,255,.25); }
+.home .theme-toggle:hover { border-color: var(--navy-ink); }
