@@ -14,5 +14,5 @@ stays so.
 
 To look at it locally, open `en/index.html` in a browser; all links are relative.
 
-Page counts: GoatCounter, without cookies. The script tag is commented out in each page's `<head>` until the
-account exists. When it goes in, update the sentence about the site on `en/about.html` and `da/about.html`.
+Page counts: GoatCounter (draftline.goatcounter.com), without cookies; the script tag is in each page's `<head>`
+(not in the root redirect or the 404 page). The About pages say so.
