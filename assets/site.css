@@ -343,3 +343,15 @@ img.zoomable:focus-visible { outline: 3px solid var(--accent); outline-offset: 3
 :root[data-theme="dark"] .lightbox::backdrop { background: rgba(0, 0, 0, .9); }
 :root[data-theme="dark"] .lightbox img { box-shadow: 0 0 0 1px #333D4A, 0 20px 60px rgba(0, 0, 0, .6); }
 body.lightbox-open { overflow: hidden; }
+
+/* Try it yourself: a link to a shared test group */
+.try { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 20px 40px; align-items: center; margin-top: 56px; padding: 26px 28px; background: var(--bg); border-top: 4px solid var(--accent); }
+.try h3 { margin: 0 0 8px; font-size: 1.4rem; }
+.try p { margin: 0 0 10px; max-width: 640px; }
+.try .try-note, .try-line { color: var(--muted); font-size: .92rem; }
+.try .try-note { margin: 0; }
+.try .button { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+.ext { width: 16px; height: 16px; flex: none; }
+.try-line { margin: 24px 0 0; max-width: 760px; }
+.try-line a { font-weight: 600; color: var(--accent); }
+@media (max-width: 700px) { .try { grid-template-columns: minmax(0, 1fr); padding: 22px 20px; } .try .button { justify-self: start; white-space: normal; } }
