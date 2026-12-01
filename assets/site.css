@@ -299,3 +299,6 @@ th { font-weight: 700; border-bottom: 2px solid var(--ink); }
 :root[data-theme="dark"] .theme-toggle .sun { display: block; }
 .home .theme-toggle { color: var(--navy-ink); border-color: rgba(255,255,255,.25); }
 .home .theme-toggle:hover { border-color: var(--navy-ink); }
+
+/* A source inside a card */
+.card .cite { display: block; margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); font-size: .85rem; line-height: 1.45; color: var(--muted); }
