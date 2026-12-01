@@ -118,6 +118,7 @@ th { font-weight: 700; border-bottom: 2px solid var(--ink); }
 
 /* Language chooser (root page) */
 .chooser { min-height: 100vh; display: grid; place-items: center; padding: 16px; text-align: center; background: var(--navy); color: var(--navy-ink); }
+.chooser .tagline { margin: 0; color: var(--navy-accent); }
 .chooser .links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
 .chooser .button { background: var(--navy-accent); color: #1E2734; }
 
