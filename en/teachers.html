@@ -122,21 +122,36 @@
   </div>
 </section>
 
-<section class="section ask" id="ask" aria-labelledby="ask-h">
-  <div class="wrap">
+<section class="section ask" id="apply" aria-labelledby="apply-h">
+  <div class="wrap apply">
     <div class="section-head">
-      <p class="eyebrow">What we ask</p>
-      <h2 id="ask-h">Two things, if it makes sense to you</h2>
-      <p>We want to hear how your students write, alone and together, and what teachers and supervisors can see of it today.</p>
+      <p class="eyebrow">Try Draftline</p>
+      <h2 id="apply-h">Apply to try Draftline</h2>
+      <p>We take on a few classes at a time, so we can help them get started and learn from it. Tell us what you would use Draftline for, and what problem it should solve.</p>
     </div>
-    <div class="three">
-      <div class="card"><h3>Now</h3><p>Half an hour's conversation with two or three leaders or teachers where students write a lot, alone and together.</p></div>
-      <div class="card"><h3>Perhaps later</h3><p>Trying Draftline with a class, if the conversation shows it could be of use to you. We help you set it up.</p></div>
-    </div>
-    <div class="actions">
-      <a class="button" href="mailto:jdavidsen@ikk.aau.dk">Write to us</a>
-      <a href="mailto:jdavidsen@ikk.aau.dk">jdavidsen@ikk.aau.dk</a>
-    </div>
+    <form id="apply-form" class="apply-form" action="mailto:jdavidsen@ikk.aau.dk" method="post" enctype="text/plain" data-to="jdavidsen@ikk.aau.dk" data-subject="Application: trying Draftline">
+      <div class="field-row">
+        <label class="field"><span>Your name</span><input name="name" type="text" autocomplete="name" data-label="Your name"></label>
+        <label class="field"><span>Institution and programme <em>(required)</em></span><input name="institution" type="text" required placeholder="For example an upper secondary school or a teacher education programme" data-label="Institution and programme"></label>
+      </div>
+      <label class="field"><span>What would you use Draftline for? <em>(required)</em></span><textarea name="use" rows="4" required placeholder="For example a course with larger written assignments, or group projects in the fourth semester" data-label="What would you use Draftline for?"></textarea></label>
+      <label class="field"><span>What problem should it solve? <em>(required)</em></span><textarea name="problem" rows="4" required placeholder="For example that we only see how a text came about once it has been handed in" data-label="What problem should it solve?"></textarea></label>
+      <div class="field-row">
+        <fieldset class="field choice" data-label="Do the students write alone or in groups?">
+          <legend>Do the students write alone or in groups?</legend>
+          <label><input type="radio" name="how" value="Alone"> Alone</label>
+          <label><input type="radio" name="how" value="In groups"> In groups</label>
+          <label><input type="radio" name="how" value="Both"> Both</label>
+        </fieldset>
+        <label class="field"><span>When, and how many?</span><input name="when" type="text" placeholder="For example spring 2027, two classes of about 25 students" data-label="When, and how many?"></label>
+      </div>
+      <div class="actions">
+        <button class="button" type="submit">Send the application</button>
+        <span class="apply-note">The button opens your own mail program with an e-mail to us, filled in with your answers. This site stores nothing.</span>
+      </div>
+      <p id="apply-done" class="apply-done" hidden>Your mail program should now be open with the application. If nothing happened, write directly to <a href="mailto:jdavidsen@ikk.aau.dk">jdavidsen@ikk.aau.dk</a>.</p>
+      <p class="apply-alt">Or write directly to <a href="mailto:jdavidsen@ikk.aau.dk">jdavidsen@ikk.aau.dk</a>.</p>
+    </form>
   </div>
 </section>
 
@@ -147,5 +162,6 @@
     <p>Screenshots from a demo group with invented names and content. This site sets no cookies.</p>
   </div>
 </footer>
+<script src="../assets/apply.js" defer></script>
 </body>
 </html>

@@ -74,21 +74,36 @@
   </div>
 </section>
 
-<section class="section ask" id="ask" aria-labelledby="ask-h">
-  <div class="wrap">
+<section class="section ask" id="apply" aria-labelledby="apply-h">
+  <div class="wrap apply">
     <div class="section-head">
-      <p class="eyebrow">Det beder vi om</p>
-      <h2 id="ask-h">To ting, hvis det giver mening for jer</h2>
-      <p>Vi vil gerne høre, hvordan jeres elever og studerende skriver, alene og sammen, og hvad lærere og vejledere kan se af det i dag.</p>
+      <p class="eyebrow">Prøv Draftline</p>
+      <h2 id="apply-h">Søg om at prøve Draftline</h2>
+      <p>Vi tager nogle få hold ind ad gangen, så vi kan hjælpe dem godt i gang og lære af det. Fortæl os, hvad I vil bruge Draftline til, og hvilket problem det skal løse.</p>
     </div>
-    <div class="three">
-      <div class="card"><h3>Nu</h3><p>En halv times samtale med to eller tre ledere eller lærere, hvor eleverne eller de studerende skriver meget, alene og sammen.</p></div>
-      <div class="card"><h3>Måske senere</h3><p>At prøve Draftline med et hold, hvis samtalen viser, at det kan bruges hos jer. Vi hjælper med at sætte det op.</p></div>
-    </div>
-    <div class="actions">
-      <a class="button" href="mailto:jdavidsen@ikk.aau.dk">Skriv til os</a>
-      <a href="mailto:jdavidsen@ikk.aau.dk">jdavidsen@ikk.aau.dk</a>
-    </div>
+    <form id="apply-form" class="apply-form" action="mailto:jdavidsen@ikk.aau.dk" method="post" enctype="text/plain" data-to="jdavidsen@ikk.aau.dk" data-subject="Ansøgning: prøv Draftline">
+      <div class="field-row">
+        <label class="field"><span>Dit navn</span><input name="name" type="text" autocomplete="name" data-label="Dit navn"></label>
+        <label class="field"><span>Institution og uddannelse <em>(skal udfyldes)</em></span><input name="institution" type="text" required placeholder="Fx et gymnasium, en erhvervsskole eller læreruddannelsen" data-label="Institution og uddannelse"></label>
+      </div>
+      <label class="field"><span>Hvad vil I bruge Draftline til? <em>(skal udfyldes)</em></span><textarea name="use" rows="4" required placeholder="Fx et forløb med større skriftlige opgaver i 2.g, eller gruppeprojekter på 4. semester" data-label="Hvad vil I bruge Draftline til?"></textarea></label>
+      <label class="field"><span>Hvilket problem skal det løse? <em>(skal udfyldes)</em></span><textarea name="problem" rows="4" required placeholder="Fx at vi først ser, hvordan teksten blev til, når den er afleveret" data-label="Hvilket problem skal det løse?"></textarea></label>
+      <div class="field-row">
+        <fieldset class="field choice" data-label="Skriver de alene eller i grupper?">
+          <legend>Skriver de alene eller i grupper?</legend>
+          <label><input type="radio" name="how" value="Alene"> Alene</label>
+          <label><input type="radio" name="how" value="I grupper"> I grupper</label>
+          <label><input type="radio" name="how" value="Begge dele"> Begge dele</label>
+        </fieldset>
+        <label class="field"><span>Hvornår, og hvor mange?</span><input name="when" type="text" placeholder="Fx foråret 2027, to hold med ca. 25 elever" data-label="Hvornår, og hvor mange?"></label>
+      </div>
+      <div class="actions">
+        <button class="button" type="submit">Send ansøgningen</button>
+        <span class="apply-note">Knappen åbner dit eget mailprogram med en mail til os, hvor dine svar er udfyldt. Siden gemmer intet.</span>
+      </div>
+      <p id="apply-done" class="apply-done" hidden>Dit mailprogram skulle nu være åbnet med ansøgningen. Sker der ikke noget, så skriv direkte til <a href="mailto:jdavidsen@ikk.aau.dk">jdavidsen@ikk.aau.dk</a>.</p>
+      <p class="apply-alt">Eller skriv direkte til <a href="mailto:jdavidsen@ikk.aau.dk">jdavidsen@ikk.aau.dk</a>.</p>
+    </form>
   </div>
 </section>
 
@@ -99,5 +114,6 @@
     <p>Skærmbilleder fra en demogruppe med opdigtede navne og indhold. Siden sætter ingen cookies.</p>
   </div>
 </footer>
+<script src="../assets/apply.js" defer></script>
 </body>
 </html>
