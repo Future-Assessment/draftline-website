@@ -7,7 +7,7 @@ stays so.
 - `index.html` sends visitors to `da/` or `en/` from the browser's language, with links for when scripts are off.
 - Every page exists in both languages under the same file name; the language link in the header points to the
   other one. Change both when you change one.
-- `assets/site.css`: navy, warm paper and rust as in the Draftline presentations (light and dark follow the system). Source Serif 4 and IBM Plex Sans are served from `assets/fonts/` (SIL Open Font License), so no visitor is sent to Google. No cookies.
+- `assets/site.css`: navy, warm paper and rust as in the Draftline presentations (the site starts light; a button in the header switches to dark, remembered in the browser's localStorage). Source Serif 4 and IBM Plex Sans are served from `assets/fonts/` (SIL Open Font License), so no visitor is sent to Google. No cookies.
 - `assets/img/` holds screenshots from the demo group of a throwaway test server (invented names and content).
 - `404.html` uses absolute links to `/draftline-website/`; change them if the address changes.
 - `GLOSSARY.md` lists the Danish words for the app's names.
