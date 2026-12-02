@@ -1,7 +1,7 @@
 # Draftline website
 
-The public pages that present Draftline to teachers and institutions, in Danish and English. Draftline itself is
-in English, so the Danish pages write in Danish and give the app's own name in parentheses the first time, for
+The public pages that present Draftline to teachers and institutions, in Danish and English. Draftline's student page
+is in Danish and English, but the teacher's dashboard is in English only, so the Danish pages give the dashboard's own name in parentheses the first time, for
 example "samtalepunkter (*Talking points*)", so readers can find it in the app. These are the Danish words.
 
 ## The app's names
