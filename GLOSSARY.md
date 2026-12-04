@@ -1,8 +1,8 @@
 # Draftline website
 
 The public pages that present Draftline to teachers and institutions, in Danish and English. Draftline's student page
-is in Danish and English, but the teacher's dashboard is in English only, so the Danish pages give the dashboard's own name in parentheses the first time, for
-example "samtalepunkter (*Talking points*)", so readers can find it in the app. These are the Danish words.
+and the teacher's dashboard are both in Danish and English, so the Danish pages use the app's own Danish names, which
+readers find in the app as they are. These are the Danish words.
 
 ## The app's names
 
@@ -20,7 +20,7 @@ _Avoid_: vidensgraf
 **Our process** / **vores proces**:
 The students' own view of their group's process.
 
-**Records** / **registreringer**:
+**Records** / **aktivitet** (the dashboard tab's Danish name):
 The detailed material about a group: timeline, AI interactions, process log, exports.
 
 **Origin** / **oprindelse**:
