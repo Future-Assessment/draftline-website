@@ -7,6 +7,10 @@
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     if (form.reportValidity && !form.reportValidity()) return;
+    // Count that the form was used (the event name only, never what was written in it).
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({ path: "apply-form-" + (document.documentElement.lang || ""), title: "Application form", event: true });
+    }
     var lines = [];
     var fields = form.querySelectorAll("[data-label]");
     for (var i = 0; i < fields.length; i++) {

@@ -16,6 +16,9 @@ To look at it locally, open `en/index.html` in a browser; all links are relative
 
 Page counts: GoatCounter (draftline.goatcounter.com), without cookies; the script tag is in each page's `<head>`
 (not in the root redirect or the 404 page). The About pages say so.
+Clicks are counted on links marked `data-goatcounter-click="<what>-<page>-<lang>"` (test group, e-mail, team page,
+language switch) and by `assets/apply.js` when the application form is sent (`apply-form-<lang>`, never its content).
+Give new links worth counting the same kind of name. Visit times etc. come from the export script `scripts/website/stats.js` in the (private) Draftline repository.
 
 Search engines: every page has an absolute `canonical`, `hreflang` links to both languages and `x-default` (the
 language chooser), and Open Graph tags with a 1200×630 preview image (`assets/img/og-da.jpg`, `og-en.jpg`).
