@@ -48,6 +48,21 @@ _Avoid_: vurdering (as the noun for this)
 **Web edition** / **webudgave**:
 Draftline hosted on the web, on the way.
 
+## Levels of education
+
+**Upper secondary** / **ungdomsuddannelser**:
+stx, hhx, htx, hf, EUD/EUX and FGU, with pupils called *elever*.
+_Avoid_: ungdomsskole (the municipalities' leisure-time school, a different thing)
+
+**Gymnasium** / **gymnasiet**:
+stx and hhx only; used where a figure or a practice covers just these, as EVA's figures do.
+
+**Higher education** / **videregående uddannelser**:
+Universities, professionshøjskoler and erhvervsakademier, with students called *studerende*.
+
+**Primary and lower secondary school** / **folkeskolen**:
+Grades 0–9. On the site only as a level that is on the way, not one Draftline is used in yet.
+
 ## Who writes
 
 **Student** / **elev**, **studerende**:
