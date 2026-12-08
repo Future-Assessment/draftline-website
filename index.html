@@ -27,7 +27,8 @@
   (function () {
     var langs = navigator.languages || [navigator.language || ""];
     var first = langs.filter(function (l) { return /^(da|en)\b/i.test(l); })[0] || "en";
-    location.replace(/^da/i.test(first) ? "da/index.html" : "en/index.html");
+    // Keep ?utm_source=… so GoatCounter still sees where the visitor came from.
+    location.replace((/^da/i.test(first) ? "da/index.html" : "en/index.html") + location.search + location.hash);
   })();
 </script>
 </head>
