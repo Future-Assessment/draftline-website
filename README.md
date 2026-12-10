@@ -9,7 +9,8 @@ stays so.
   other one. Change both when you change one.
 - `assets/site.css`: navy, warm paper and rust as in the Draftline presentations (the site starts light; a button in the header switches to dark, remembered in the browser's localStorage). Source Serif 4 and IBM Plex Sans are served from `assets/fonts/` (SIL Open Font License), so no visitor is sent to Google. No cookies.
 - `assets/img/` holds screenshots from the demo group of a throwaway test server (invented names and content).
-- `404.html` uses absolute links to `/draftline-website/`; change them if the address changes.
+- The site is served at https://draftline.dk/ (custom domain on GitHub Pages; `CNAME` holds the name, DNS is at
+  Simply.com). Pages carry absolute URLs to it in canonical, hreflang and Open Graph tags, and `404.html` links from `/`.
 - `GLOSSARY.md` lists the Danish words for the app's names.
 
 To look at it locally, open `en/index.html` in a browser; all links are relative.
