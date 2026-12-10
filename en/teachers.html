@@ -21,7 +21,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/img/icon-192.png" type="image/png">
-<link rel="stylesheet" href="../assets/site.css?v=2026120107">
+<link rel="stylesheet" href="../assets/site.css?v=2026121001">
 <script src="../assets/theme.js?v=2026120107"></script>
 <!-- GoatCounter: page counts without cookies -->
 <script data-goatcounter="https://draftline.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -62,17 +62,73 @@
         <h3>A student writes their own text</h3>
         <p>The student writes an assignment in their browser, with the Draftline app running on their own computer, and sends you a feedback link when they want a response. You open the text in your browser, with no app and no password, comment on passages and reply in the discussions. The student can make a new link at any time, and the old one stops working.</p>
         <p>Draftline records the writing in the same way as in a group: what was written, what was pasted, and how AI was used. You can reach the text while the student's Draftline is running.</p>
+        <p>At a school you can also set an assignment that students write individually. Each student then gets a document of their own, and you follow them on the dashboard. <a href="#school">See how →</a></p>
       </div>
       <div class="card">
         <span class="tag">Together</span>
         <h3>A group writes one shared text</h3>
-        <p>You create a group and give the students its code or a link. The group writes one text in the browser, at the same time or one after the other, with a shared plan. You follow the group on the dashboard between meetings and bring the talking points to supervision.</p>
+        <p>At a school you set an assignment in the class, and the students start the document and invite each other. Without a school, you create a document and give the students its code or a link. The group writes one text in the browser, at the same time or one after the other, with a shared plan. You follow the group on the dashboard between meetings and bring the talking points to supervision.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section sand" aria-labelledby="alone">
+<section class="section sand" id="school" aria-labelledby="school-h">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">For a whole school</p>
+      <h2 id="school-h">The school, its classes and assignments</h2>
+      <p>When a whole school uses Draftline, this is how it fits together. Each student has one student code for everything at the school, and Draftline never asks for students' e-mail addresses.</p>
+    </div>
+    <figure class="org" aria-labelledby="org-cap">
+      <ol class="org-flow">
+        <li class="org-step">
+          <span class="org-who">School admin</span>
+          <h3>The school</h3>
+          <p>The school admin creates the school's teachers, students and classes.</p>
+          <ul class="org-chips"><li>Teachers</li><li>Students</li><li>Classes</li></ul>
+        </li>
+        <li class="org-step">
+          <span class="org-who">School admin or teacher</span>
+          <h3>The class</h3>
+          <p>One class list, shared by all the class's teachers. A base class and a course are both a class.</p>
+          <ul class="org-chips"><li>3.Y</li><li>Bio B</li></ul>
+        </li>
+        <li class="org-step">
+          <span class="org-who">Teacher</span>
+          <h3>The assignment</h3>
+          <p>You set it in the class, with a subject, the task and a deadline if you want one.</p>
+          <ul class="org-branch">
+            <li><b>Together</b>Students start a document and invite classmates.</li>
+            <li><b>Individually</b>Each student on the list gets a document of their own at once.</li>
+          </ul>
+        </li>
+        <li class="org-step">
+          <span class="org-who">Students</span>
+          <h3>The document</h3>
+          <p>The text the students write. The group is whoever writes it.</p>
+          <p>The assignment's teachers are its supervisors. You see the documents of your own assignments, not other subjects'.</p>
+        </li>
+      </ol>
+      <div class="org-lower">
+        <div class="org-own">
+          <span class="org-who">Student, no assignment</span>
+          <h3>A document the student starts</h3>
+          <p>The student starts a document, keeps it in folders of their own, such as one per subject, and invites classmates and a teacher by name. That teacher becomes the supervisor of that one document. With no supervisor, only the students themselves see the process.</p>
+        </div>
+      </div>
+      <figcaption id="org-cap">From school to document. A document comes from an assignment or from the students themselves.</figcaption>
+    </figure>
+    <ul class="rows">
+      <li><span class="n">1</span><b>Students get their code</b><span class="d">From the class list: print slips, copy the list, or send each student a personal link that signs them in without typing the code.</span></li>
+      <li><span class="n">2</span><b>The student signs in</b><span class="d">With their student code, on any device. Their home page shows their documents, invitations, what waits for their answer, and the class's open assignments with their deadlines, if any.</span></li>
+      <li><span class="n">3</span><b>The student agrees</b><span class="d">The first time they open a document, the student sees what Draftline records, and agrees to it. A document the student hasn't opened yet records nothing.</span></li>
+      <li><span class="n">4</span><b>You follow your assignments</b><span class="d">The dashboard sorts documents by class and assignment. You see those of your own assignments and the ones students invited you into.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="alone">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">A student writing alone</p>
@@ -88,14 +144,14 @@
   </div>
 </section>
 
-<section class="section" aria-labelledby="course">
+<section class="section sand" aria-labelledby="course">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">A course with groups</p>
       <h2 id="course">How it runs</h2>
     </div>
     <ul class="rows">
-      <li><span class="n">1</span><b>Create a group</b><span class="d">Give the students its code or a link. They can join with a participant code, such as P07, instead of their name.</span></li>
+      <li><span class="n">1</span><b>Set an assignment, or create a document</b><span class="d">At a school, students see the assignment when they sign in with their student code, and invite each other. Without a school, you give them the document code or a link, and they can join with a participant code, such as P07, instead of their name.</span></li>
       <li><span class="n">2</span><b>Students agree</b><span class="d">Before they join, students see what Draftline records, and they agree to it.</span></li>
       <li><span class="n">3</span><b>The group writes</b><span class="d">One shared text in the browser, with more files if they need them, such as interview notes.</span></li>
       <li><span class="n">4</span><b>A writing session starts</b><span class="d">Each member writes what they think the group should do next. The others' answers show once you have given your own.</span></li>
@@ -105,7 +161,7 @@
   </div>
 </section>
 
-<section class="section sand" aria-label="What the students have and what you see">
+<section class="section" aria-label="What the students have and what you see">
   <div class="wrap">
     <div class="feature">
       <div class="shot"><img src="../assets/img/flow-4-process-en.webp" width="1600" height="1000" loading="lazy" alt="The students' Our process page: talking points, who is writing what with words per member, and how the group writes together."></div>
@@ -141,7 +197,7 @@
   </div>
 </section>
 
-<section class="section" aria-labelledby="notshow">
+<section class="section sand" aria-labelledby="notshow">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Read it as a question</p>

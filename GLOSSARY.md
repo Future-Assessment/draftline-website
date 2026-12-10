@@ -75,3 +75,25 @@ _Avoid_: individuel (in body text), solo
 
 **Feedback link** / **feedback-link**:
 The link a student writing alone gives the teacher, to open that one text in a browser and comment on it.
+
+## A whole school
+
+**School admin** / **skoleadministrator**:
+The person who creates a school's teachers, students and classes.
+
+**Class** / **klasse**:
+One list of students at the school, shared by its teachers: a base class (3.Y) and a course (Bio B) are both a class.
+_Avoid_: hold (as a separate term)
+
+**Assignment** / **opgave**:
+What a teacher sets in a class: subject, task and an optional deadline. Written **together** (*sammen*) or
+**individually** (*individuelt*): the app's own labels, so *individuelt* is used here, though not for writing alone.
+
+**Student code** / **elevkode**:
+The one code a student signs in with to everything at the school; a personal link does the same.
+
+**Document** / **dokument**:
+The text students write, for an assignment or started by themselves. The group is whoever writes it.
+
+**Supervisor** / **vejleder**:
+A teacher following a document: through an assignment, or invited into one document by a student.

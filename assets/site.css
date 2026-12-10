@@ -356,3 +356,28 @@ body.lightbox-open { overflow: hidden; }
 .try-line { margin: 24px 0 0; max-width: 760px; }
 .try-line a { font-weight: 600; color: var(--accent); }
 @media (max-width: 700px) { .try { grid-template-columns: minmax(0, 1fr); padding: 22px 20px; } .try .button { justify-self: start; white-space: normal; } }
+
+/* From school to document: the diagram on the teachers' page */
+.org { margin: 0 0 48px; }
+.org-flow { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px; }
+.org-step, .org-own { position: relative; margin: 0; background: var(--bg); border-top: 4px solid var(--accent); padding: 18px 20px 20px; }
+.org-step h3, .org-own h3 { margin: 6px 0 8px; font-size: 1.3rem; }
+.org-step p, .org-own p { margin: 0 0 12px; color: var(--muted); font-size: 1rem; line-height: 1.5; }
+.org-step > :last-child, .org-own > :last-child { margin-bottom: 0; }
+.org-who { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.org-step:not(:last-child)::after { content: "→"; position: absolute; right: -29px; top: 50%; transform: translateY(-50%); color: var(--accent); font: 700 1.5rem/1 var(--sans); }
+.org-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
+.org-chips li { margin: 0; background: var(--accent-soft); border-radius: 999px; padding: 3px 11px; font-size: .85rem; font-weight: 600; }
+.org-branch { list-style: none; display: grid; gap: 8px; margin: 0; padding: 0; }
+.org-branch li { margin: 0; background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 8px 11px; font-size: .92rem; line-height: 1.4; }
+.org-branch b { display: block; }
+.org-lower { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px; margin-top: 40px; }
+.org-own { grid-column: 3 / 5; border-top-style: dashed; }
+.org-own::before { content: "↑"; position: absolute; top: -36px; right: calc((100% - 36px) / 4); transform: translateX(50%); color: var(--accent); font: 700 1.5rem/1 var(--sans); }
+.org figcaption { margin-top: 16px; color: var(--muted); font-size: .95rem; }
+@media (max-width: 900px) {
+  .org-flow, .org-lower { grid-template-columns: minmax(0, 1fr); }
+  .org-step:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -31px; transform: translateX(-50%); }
+  .org-own { grid-column: 1; }
+  .org-own::before { right: 50%; }
+}
