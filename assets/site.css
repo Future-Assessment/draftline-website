@@ -45,7 +45,8 @@ a { color: var(--accent); text-underline-offset: 2px; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
 img { max-width: 100%; height: auto; display: block; }
-h1, h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.15; letter-spacing: 0; }
+b, strong { font-weight: 600; }
 h1 { font-size: clamp(2rem, 5vw, 2.9rem); margin: 0 0 .5em; }
 h2 { font-size: 1.7rem; margin: 2em 0 .5em; }
 h3 { font-size: 1.2rem; margin: 1.6em 0 .4em; }
@@ -59,7 +60,7 @@ li { margin-bottom: .35em; }
 @media (min-width: 700px) { .wrap { padding: 0 32px; } }
 .prose { max-width: 680px; }
 
-.eyebrow { font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 14px; }
+.eyebrow { font-size: 1rem; font-weight: 600; color: var(--accent); margin: 0 0 12px; }
 
 /* Header */
 .site-header { background: var(--bg); border-bottom: 1px solid var(--line); }
@@ -98,12 +99,12 @@ figcaption { color: var(--muted); font-size: .95rem; margin-top: 12px; max-width
 .card { background: var(--surface); border-top: 4px solid var(--accent); padding: 20px 22px; }
 .card h3 { margin-top: 0; }
 .card p:last-child { margin-bottom: 0; }
-.card .status { display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+.card .status { display: inline-block; font-size: .9rem; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
 .card .status.now { color: var(--accent); }
 
 table { border-collapse: collapse; width: 100%; margin: 8px 0 24px; font-size: .97rem; }
 th, td { text-align: left; vertical-align: top; padding: 12px 14px 12px 0; border-bottom: 1px solid var(--line); }
-th { font-weight: 700; border-bottom: 2px solid var(--ink); }
+th { font-weight: 600; border-bottom: 2px solid var(--ink); }
 .table-scroll { overflow-x: auto; }
 
 .note { background: var(--navy); color: var(--navy-ink); padding: 18px 22px; max-width: 680px; }
@@ -211,7 +212,7 @@ th { font-weight: 700; border-bottom: 2px solid var(--ink); }
 .runs li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; padding: 16px 0; border-bottom: 1px solid var(--line); margin: 0; }
 .runs b { font-size: 1.05rem; }
 .runs span { color: var(--muted); grid-column: 1 / -1; }
-.tag { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); align-self: center; }
+.tag { font-size: .9rem; font-weight: 600; color: var(--accent); align-self: center; }
 .tag.later { color: var(--muted); }
 
 /* The ask */
@@ -318,9 +319,7 @@ th { font-weight: 700; border-bottom: 2px solid var(--ink); }
 .flow figure { margin: 0; }
 /* The thumbnail zooms in on the part the caption is about; the lightbox shows the whole screen. */
 .flow-shot { overflow: hidden; aspect-ratio: 16 / 10; border: 1px solid var(--line); border-radius: 10px; background: #FFFFFF; box-shadow: var(--shadow); }
-.flow-shot img { width: 100%; border: 0; border-radius: 0; box-shadow: none; transform: scale(var(--z, 1)); transform-origin: var(--fx, 50%) var(--fy, 50%); transition: transform .25s ease; }
-.flow-shot:hover img { transform: scale(calc(var(--z, 1) * 1.03)); }
-@media (prefers-reduced-motion: reduce) { .flow-shot img { transition: none; } .flow-shot:hover img { transform: scale(var(--z, 1)); } }
+.flow-shot img { width: 100%; border: 0; border-radius: 0; box-shadow: none; transform: scale(var(--z, 1)); transform-origin: var(--fx, 50%) var(--fy, 50%); }
 .flow-shot:has(img:focus-visible), .shot:has(img:focus-visible) { outline: 3px solid var(--accent); outline-offset: 3px; }
 .flow figcaption { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; align-items: baseline; color: var(--ink); font-size: 1.02rem; line-height: 1.5; margin-top: 16px; max-width: none; }
 .flow figcaption .n { font: 700 1.5rem/1 var(--serif); color: var(--accent); }
@@ -364,16 +363,14 @@ body.lightbox-open { overflow: hidden; }
 .org-step h3, .org-own h3 { margin: 6px 0 8px; font-size: 1.3rem; }
 .org-step p, .org-own p { margin: 0 0 12px; color: var(--muted); font-size: 1rem; line-height: 1.5; }
 .org-step > :last-child, .org-own > :last-child { margin-bottom: 0; }
-.org-who { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
-.org-step:not(:last-child)::after { content: "→"; position: absolute; right: -29px; top: 50%; transform: translateY(-50%); color: var(--accent); font: 700 1.5rem/1 var(--sans); }
-.org-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
-.org-chips li { margin: 0; background: var(--accent-soft); border-radius: 999px; padding: 3px 11px; font-size: .85rem; font-weight: 600; }
+.org-who { display: block; font-size: .9rem; font-weight: 600; color: var(--accent); }
+.org-step:not(:last-child)::after { content: "→"; position: absolute; right: -29px; top: 50%; transform: translateY(-50%); color: var(--accent); font: 400 1.5rem/1 var(--sans); }
 .org-branch { list-style: none; display: grid; gap: 8px; margin: 0; padding: 0; }
 .org-branch li { margin: 0; background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 8px 11px; font-size: .92rem; line-height: 1.4; }
 .org-branch b { display: block; }
 .org-lower { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px; margin-top: 40px; }
 .org-own { grid-column: 3 / 5; border-top-style: dashed; }
-.org-own::before { content: "↑"; position: absolute; top: -36px; right: calc((100% - 36px) / 4); transform: translateX(50%); color: var(--accent); font: 700 1.5rem/1 var(--sans); }
+.org-own::before { content: "↑"; position: absolute; top: -36px; right: calc((100% - 36px) / 4); transform: translateX(50%); color: var(--accent); font: 400 1.5rem/1 var(--sans); }
 .org figcaption { margin-top: 16px; color: var(--muted); font-size: .95rem; }
 @media (max-width: 900px) {
   .org-flow, .org-lower { grid-template-columns: minmax(0, 1fr); }
