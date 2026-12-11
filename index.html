@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="da">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Draftline</title>
-<meta name="description" content="Draftline shows how students' texts come about while they write, alone and in groups: for supervision, not control. Dansk og English.">
+<meta name="description" content="Draftline viser elevers og studerendes skriveproces, mens den foregår, alene og i grupper: hvem skrev hvad, hvad kom udefra, brugen af AI og samtalerne om teksten. Til vejledning, ikke kontrol.">
 <link rel="canonical" href="https://draftline.dk/">
 <link rel="alternate" hreflang="en" href="https://draftline.dk/en/index.html">
 <link rel="alternate" hreflang="da" href="https://draftline.dk/da/index.html">
@@ -12,24 +12,20 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Draftline">
 <meta property="og:url" content="https://draftline.dk/">
-<meta property="og:title" content="Draftline · More than the final text">
-<meta property="og:description" content="Draftline shows how students' texts come about while they write, alone and in groups: for supervision, not control. Dansk og English.">
-<meta property="og:locale" content="en_GB">
-<meta property="og:locale:alternate" content="da_DK">
-<meta property="og:image" content="https://draftline.dk/assets/img/og-en.jpg">
+<meta property="og:title" content="Draftline · Mere end bare den færdige tekst">
+<meta property="og:description" content="Draftline viser elevers og studerendes skriveproces, mens den foregår, alene og i grupper: hvem skrev hvad, hvad kom udefra, brugen af AI og samtalerne om teksten. Til vejledning, ikke kontrol.">
+<meta property="og:locale" content="da_DK">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:image" content="https://draftline.dk/assets/img/og-da.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/icon-192.png" type="image/png">
 <link rel="stylesheet" href="assets/site.css?v=2026121101">
 <script>
-  // Danish browsers go to the Danish pages, everyone else to the English ones.
-  (function () {
-    var langs = navigator.languages || [navigator.language || ""];
-    var first = langs.filter(function (l) { return /^(da|en)\b/i.test(l); })[0] || "en";
-    // Keep ?utm_source=… so GoatCounter still sees where the visitor came from.
-    location.replace((/^da/i.test(first) ? "da/index.html" : "en/index.html") + location.search + location.hash);
-  })();
+  // The site is Danish first: everyone lands on the Danish pages; English is one click away.
+  // Keep ?utm_source=… so GoatCounter still sees where the visitor came from.
+  location.replace("da/index.html" + location.search + location.hash);
 </script>
 </head>
 <body>
