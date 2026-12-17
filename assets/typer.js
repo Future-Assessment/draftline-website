@@ -2,6 +2,7 @@
 // "paste" appear all at once, highlighted the way Draftline marks pasted text; parts marked "ai" stream in
 // quickly, highlighted the way it marks text from the group's AI. The phrases are in the h1's data-phrases.
 // Screen readers get the first phrase as plain text; with reduced motion the headline just stays still.
+// A button beside the front page's links stops the writing (and shows the first phrase) and starts it again.
 (function () {
   var h1 = document.querySelector("[data-phrases]");
   if (!h1) return;
@@ -46,7 +47,12 @@
   reserve();
   window.addEventListener("resize", reserve);
 
-  var wait = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
+  // Stopping raises the round number: a wait from an earlier round never ends, so that round goes no further.
+  var round = 0;
+  var wait = function (ms) {
+    var mine = round;
+    return new Promise(function (r) { setTimeout(function () { if (mine === round) r(); }, ms); });
+  };
   var typing = function () { return 115 + Math.random() * 120; };
 
   async function write(phrase) {
@@ -101,6 +107,31 @@
       await wait(700);
       i = (i + 1) % phrases.length;
     }
+  }
+
+  var actions = document.querySelector(".hero .actions");
+  if (actions) {
+    var PAUSE = '<path d="M8 5v14M16 5v14"/>', PLAY = '<path d="M8 5l11 7-11 7z"/>';
+    var stopped = false;
+    var toggle = el("button", "type-toggle");
+    toggle.type = "button";
+    var label = function () {
+      var text = h1.getAttribute(stopped ? "data-start" : "data-stop");
+      toggle.setAttribute("aria-label", text);
+      toggle.setAttribute("title", text);
+      toggle.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (stopped ? PLAY : PAUSE) + "</svg>";
+    };
+    toggle.addEventListener("click", function () {
+      stopped = !stopped;
+      round++;
+      out.textContent = "";
+      caret.hidden = stopped;
+      caret.classList.remove("busy");
+      if (stopped) show(phrases[0]); else run();
+      label();
+    });
+    label();
+    actions.appendChild(toggle);
   }
   run();
 })();

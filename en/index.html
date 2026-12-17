@@ -21,7 +21,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/img/icon-192.png" type="image/png">
-<link rel="stylesheet" href="../assets/site.css?v=2026121101">
+<link rel="stylesheet" href="../assets/site.css?v=2026121701">
 <script src="../assets/theme.js?v=2026120107"></script>
 <!-- GoatCounter: page counts without cookies -->
 <script data-goatcounter="https://draftline.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -46,10 +46,11 @@
 <section class="hero">
   <div class="wrap">
     <p class="eyebrow">More than the final text</p>
-    <h1 data-phrases="[[[&quot;How do texts come about?&quot;, &quot;t&quot;]], [[&quot;Who wrote what?&quot;, &quot;t&quot;]], [[&quot;What came from &quot;, &quot;t&quot;], [&quot;outside&quot;, &quot;paste&quot;], [&quot;?&quot;, &quot;t&quot;]], [[&quot;How was &quot;, &quot;t&quot;], [&quot;AI&quot;, &quot;ai&quot;], [&quot; used?&quot;, &quot;t&quot;]], [[&quot;What did they talk about?&quot;, &quot;t&quot;]]]">How do texts come about?</h1>
+    <h1 data-stop="Stop the headline animation" data-start="Start the headline animation" data-phrases="[[[&quot;How do texts come about?&quot;, &quot;t&quot;]], [[&quot;Who wrote what?&quot;, &quot;t&quot;]], [[&quot;What came from &quot;, &quot;t&quot;], [&quot;outside&quot;, &quot;paste&quot;], [&quot;?&quot;, &quot;t&quot;]], [[&quot;How was &quot;, &quot;t&quot;], [&quot;AI&quot;, &quot;ai&quot;], [&quot; used?&quot;, &quot;t&quot;]], [[&quot;What did they talk about?&quot;, &quot;t&quot;]]]">How do texts come about?</h1>
     <p class="lead">Draftline shows the writing process <strong>while it happens</strong>, when students write alone or in groups: who wrote what, what was copied, how AI was used, and the conversations around the text. It opens new ways to understand learning, and to rethink assessment in an age of AI. Draftline is a research and development project at Aalborg University, and we are trying it out together with teachers and students.</p>
     <div class="actions">
       <a class="button" href="#apply">Take part in the trials</a>
+      <a class="button ghost" href="#try" data-goatcounter-click="try-hero-front-en">Try Draftline yourself</a>
     </div>
   </div>
 </section>
@@ -65,8 +66,8 @@
       <div class="card stat"><p class="num word">Two in three</p><p>final-year upper secondary students in Denmark say they have used AI to cheat in their own assignments.</p></div>
       <div class="card stat"><p class="num word">Suspicion</p><p>Danish teachers spend time suspecting, and strong students put in mistakes on purpose so as not to be suspected.</p></div>
       <div class="card stat"><p class="num">851</p><p>students in Sweden were suspended or warned for cheating with AI in 2025, up from 237 the year before.</p></div>
-      <div class="card stat"><p class="num">51 %</p><p>of US pupils in grades 6 to 12 worry they may be accused of cheating with AI, even when they didn't.</p></div>
-      <div class="card stat"><p class="num">61 %</p><p>of essays by non-native English writers were wrongly flagged as AI-written by AI detectors.</p></div>
+      <div class="card stat"><p class="num">51%</p><p>of US pupils in grades 6 to 12 worry they may be accused of cheating with AI, even when they didn't.</p></div>
+      <div class="card stat"><p class="num">61%</p><p>of essays by non-native English writers were wrongly flagged as AI-written by AI detectors.</p></div>
       <div class="card stat"><p class="num word">Drafts</p><p>England's exam bodies now ask schools to keep drafts and version history, and treat AI detectors as weak evidence.</p></div>
     </div>
     <p class="turn">Draftline moves the attention from the finished product to the process, while there is still time to talk about it.</p>
@@ -86,7 +87,7 @@
       <li><span class="n">3</span><b>The use of AI</b><span class="d">How the student or the group <span class="swatch" style="--s: color-mix(in srgb, var(--ai) 28%, transparent)">used AI</span>: what they asked, and what they kept.</span></li>
       <li><span class="n">4</span><b>The conversations</b><span class="d">Comments and discussions about the text along the way, typed, spoken or on video.</span></li>
     </ul>
-    <p class="callout"><strong>For supervision, not control:</strong> the students see the same as the teacher, and no AI assesses the text.</p>
+    <p class="callout"><strong>For supervision, not control:</strong> the students see the same talking points as the teacher, and no AI assesses the text.</p>
   </div>
 </section>
 
@@ -134,7 +135,7 @@
     </ol>
     <p class="flow-note">Click a screenshot to see it larger.</p>
     <a class="more" href="teachers.html">More for teachers →</a>
-    <div class="try" aria-labelledby="try-h">
+    <div class="try" id="try" role="group" aria-labelledby="try-h">
       <div>
         <h3 id="try-h">Try it yourself</h3>
         <p>Write along in a test group with three invented students, Emma, Noah and Leila, and their assignment on phones in bed and sleep. It has a plan, typed, pasted and AI text, comments and a comment from the supervisor.</p>
@@ -155,7 +156,7 @@
       <div class="not"><h3>Grade</h3><p>It is not for grading, ranking or catching students.</p></div>
       <div class="not"><h3>Assess</h3><p>The AI gives feedback when a student asks. Never grades, levels or verdicts on learning objectives.</p></div>
       <div class="not"><h3>Single out in a group</h3><p>In a group, talking points are about the group and the text, never about one student's activity.</p></div>
-      <div class="not"><h3>Send data away</h3><p>Everything stays where Draftline runs. Only questions to a cloud AI go out.</p></div>
+      <div class="not"><h3>Send data away</h3><p>The data stays where Draftline runs; with the web edition, that is the web edition's server. When someone asks a cloud AI, the question, draft, plan and open discussions are sent to it.</p></div>
     </div>
     <p style="margin-top: 32px"><a class="more" href="principles.html">Read the principles →</a></p>
   </div>
@@ -202,9 +203,11 @@
       </div>
       <div class="actions">
         <button class="button" type="submit">Send the enquiry</button>
-        <span class="apply-note">The button opens your own mail program with an e-mail to us, filled in with your answers. This site stores nothing.</span>
+        <button class="button ghost" id="apply-copy" type="button" hidden data-copied="Your answers are copied. Paste them into an e-mail to jdavidsen@ikk.aau.dk." data-failed="The answers could not be copied. Write directly to jdavidsen@ikk.aau.dk.">Copy the answers</button>
+        <span class="apply-note">The button opens your own mail program with an e-mail to us, filled in with your answers. If you use webmail, copy the answers instead. This site stores nothing.</span>
       </div>
-      <p id="apply-done" class="apply-done" hidden>Your mail program should now be open with the enquiry. If nothing happened, write directly to <a href="mailto:jdavidsen@ikk.aau.dk" data-goatcounter-click="email-front-en">jdavidsen@ikk.aau.dk</a>.</p>
+      <p id="apply-done" class="apply-done" hidden>We asked your browser to open your mail program. The enquiry is only sent when you send that e-mail. If nothing opened, copy the answers and send them to <a href="mailto:jdavidsen@ikk.aau.dk" data-goatcounter-click="email-front-en">jdavidsen@ikk.aau.dk</a>.</p>
+      <p id="apply-status" class="apply-status" role="status"></p>
       <p class="apply-alt">Or write directly to <a href="mailto:jdavidsen@ikk.aau.dk" data-goatcounter-click="email-front-en">jdavidsen@ikk.aau.dk</a>.</p>
     </form>
   </div>
@@ -217,8 +220,8 @@
     <p>Screenshots from a demo group with invented names and content. This site sets no cookies.</p>
   </div>
 </footer>
-<script src="../assets/typer.js?v=2026120107" defer></script>
+<script src="../assets/typer.js?v=2026121701" defer></script>
 <script src="../assets/lightbox.js?v=2026120107" defer></script>
-<script src="../assets/apply.js?v=2026120601" defer></script>
+<script src="../assets/apply.js?v=2026121701" defer></script>
 </body>
 </html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Principper · Draftline</title>
-<meta name="description" content="De beslutninger, Draftline bygger på: til vejledning, ikke kontrol; samme billede for elever og lærer; feedback, aldrig bedømmelse.">
+<meta name="description" content="De beslutninger, Draftline bygger på: til vejledning, ikke kontrol; samme samtalepunkter for elever og lærer; feedback, aldrig bedømmelse.">
 <link rel="canonical" href="https://draftline.dk/da/principles.html">
 <link rel="alternate" hreflang="da" href="https://draftline.dk/da/principles.html">
 <link rel="alternate" hreflang="en" href="https://draftline.dk/en/principles.html">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Draftline">
 <meta property="og:url" content="https://draftline.dk/da/principles.html">
 <meta property="og:title" content="Principper · Draftline">
-<meta property="og:description" content="De beslutninger, Draftline bygger på: til vejledning, ikke kontrol; samme billede for elever og lærer; feedback, aldrig bedømmelse.">
+<meta property="og:description" content="De beslutninger, Draftline bygger på: til vejledning, ikke kontrol; samme samtalepunkter for elever og lærer; feedback, aldrig bedømmelse.">
 <meta property="og:locale" content="da_DK">
 <meta property="og:locale:alternate" content="en_GB">
 <meta property="og:image" content="https://draftline.dk/assets/img/og-da.jpg">
@@ -21,7 +21,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/img/icon-192.png" type="image/png">
-<link rel="stylesheet" href="../assets/site.css?v=2026121101">
+<link rel="stylesheet" href="../assets/site.css?v=2026121701">
 <script src="../assets/theme.js?v=2026120107"></script>
 <!-- GoatCounter: page counts without cookies -->
 <script data-goatcounter="https://draftline.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -62,7 +62,7 @@
       <li><span class="n">3</span><b>Om gruppen, ikke om én elev</b><span class="d">I en gruppe handler samtalepunkterne om gruppen og dens tekst, aldrig om én elevs aktivitet. Et billede per medlem er der, når samtalen har brug for det, ikke som en rangliste.</span></li>
       <li><span class="n">4</span><b>Feedback, aldrig bedømmelse</b><span class="d">AI'en giver feedback, når en elev spørger. Den giver ikke karakterer, placerer ikke arbejdet på et niveau og afgør ikke, om et læringsmål er nået.</span></li>
       <li><span class="n">5</span><b>Ingen AI bedømmer teksten</b><span class="d">Samtalepunkter, procesindikatorer og idékortet beregnes ud fra det, Draftline registrerer, med faste regler, ikke med AI. De tæller ord og registreringer, ikke mening.</span></li>
-      <li><span class="n">6</span><b>Data bliver, hvor Draftline kører</b><span class="d">På lærerens eller elevens computer eller på institutionens server. Det, der går andre steder hen, er det, der sendes til AI'en, når nogen spørger (intet, med en lokal model).</span></li>
+      <li><span class="n">6</span><b>Data bliver, hvor Draftline kører</b><span class="d">På lærerens eller elevens computer eller på institutionens server; i webudgaven på webudgavens server. Det, der går andre steder hen, er det, der sendes til AI'en, når nogen spørger (intet, med en lokal model).</span></li>
     </ul>
   </div>
 </section>
@@ -78,7 +78,7 @@
       <div class="card"><span class="tag later">Det gør AI'en aldrig</span><h3>Bedømmelse</h3><p>Placerer arbejdet eller en elev på en skala: en karakter, et niveau, et læringsmål nået eller ej, en rangordning.</p></div>
     </div>
     <div class="prose" style="margin-top: 28px">
-      <p>Bliver den bedt om en karakter, siger den kort, at det gør den ikke, og giver feedback i stedet. At spørge er ikke et signal: intet flag, intet samtalepunkt, ingen optælling. I en gruppe kan den nævne skribenter for at vise, hvor dele af teksten mødes eller er uenige, men den bedømmer aldrig et medlems bidrag eller indsats, og den får ikke procesdata.</p>
+      <p>Bliver den bedt om en karakter, siger den kort, at det gør den ikke, og giver feedback i stedet. At spørge er ikke et signal: intet flag, intet samtalepunkt, ingen optælling. I en gruppe kan den nævne skribenter for at vise, hvor dele af teksten mødes eller er uenige, men den bedømmer aldrig et medlems bidrag eller indsats, og den får ikke procesdata. Vejlederen kan læse gruppens AI-spørgsmål og -svar under <em>Aktivitet</em> på dashboardet.</p>
     </div>
   </div>
 </section>
@@ -114,9 +114,11 @@
       </div>
       <div class="actions">
         <button class="button" type="submit">Send henvendelsen</button>
-        <span class="apply-note">Knappen åbner dit eget mailprogram med en mail til os, hvor dine svar er udfyldt. Siden gemmer intet.</span>
+        <button class="button ghost" id="apply-copy" type="button" hidden data-copied="Svarene er kopieret. Sæt dem ind i en mail til jdavidsen@ikk.aau.dk." data-failed="Svarene kunne ikke kopieres. Skriv direkte til jdavidsen@ikk.aau.dk.">Kopiér svarene</button>
+        <span class="apply-note">Knappen åbner dit eget mailprogram med en mail til os, hvor dine svar er udfyldt. Bruger du webmail, så kopiér svarene i stedet. Siden gemmer intet.</span>
       </div>
-      <p id="apply-done" class="apply-done" hidden>Dit mailprogram skulle nu være åbnet med henvendelsen. Sker der ikke noget, så skriv direkte til <a href="mailto:jdavidsen@ikk.aau.dk" data-goatcounter-click="email-principles-da">jdavidsen@ikk.aau.dk</a>.</p>
+      <p id="apply-done" class="apply-done" hidden>Vi har bedt din browser om at åbne dit mailprogram. Henvendelsen er først sendt, når du sender mailen. Åbnede der ikke noget, så kopiér svarene, og send dem til <a href="mailto:jdavidsen@ikk.aau.dk" data-goatcounter-click="email-principles-da">jdavidsen@ikk.aau.dk</a>.</p>
+      <p id="apply-status" class="apply-status" role="status"></p>
       <p class="apply-alt">Eller skriv direkte til <a href="mailto:jdavidsen@ikk.aau.dk" data-goatcounter-click="email-principles-da">jdavidsen@ikk.aau.dk</a>.</p>
     </form>
   </div>
@@ -129,6 +131,6 @@
     <p>Skærmbilleder fra en demogruppe med opdigtede navne og indhold. Siden sætter ingen cookies.</p>
   </div>
 </footer>
-<script src="../assets/apply.js?v=2026120601" defer></script>
+<script src="../assets/apply.js?v=2026121701" defer></script>
 </body>
 </html>
