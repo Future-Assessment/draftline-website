@@ -46,7 +46,7 @@ Placing the work or a student on a scale: a grade, a level, a learning objective
 _Avoid_: vurdering (as the noun for this)
 
 **Web edition** / **webudgave**:
-Draftline hosted on the web, on the way.
+Draftline hosted on the web, in trials.
 
 ## Levels of education
 

@@ -21,7 +21,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/img/icon-192.png" type="image/png">
-<link rel="stylesheet" href="../assets/site.css?v=2026121101">
+<link rel="stylesheet" href="../assets/site.css?v=2026121701">
 <script src="../assets/theme.js?v=2026120107"></script>
 <!-- GoatCounter: page counts without cookies -->
 <script data-goatcounter="https://draftline.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -100,9 +100,11 @@
       </div>
       <div class="actions">
         <button class="button" type="submit">Send the enquiry</button>
-        <span class="apply-note">The button opens your own mail program with an e-mail to us, filled in with your answers. This site stores nothing.</span>
+        <button class="button ghost" id="apply-copy" type="button" hidden data-copied="Your answers are copied. Paste them into an e-mail to jdavidsen@ikk.aau.dk." data-failed="The answers could not be copied. Write directly to jdavidsen@ikk.aau.dk.">Copy the answers</button>
+        <span class="apply-note">The button opens your own mail program with an e-mail to us, filled in with your answers. If you use webmail, copy the answers instead. This site stores nothing.</span>
       </div>
-      <p id="apply-done" class="apply-done" hidden>Your mail program should now be open with the enquiry. If nothing happened, write directly to <a href="mailto:jdavidsen@ikk.aau.dk" data-goatcounter-click="email-about-en">jdavidsen@ikk.aau.dk</a>.</p>
+      <p id="apply-done" class="apply-done" hidden>We asked your browser to open your mail program. The enquiry is only sent when you send that e-mail. If nothing opened, copy the answers and send them to <a href="mailto:jdavidsen@ikk.aau.dk" data-goatcounter-click="email-about-en">jdavidsen@ikk.aau.dk</a>.</p>
+      <p id="apply-status" class="apply-status" role="status"></p>
       <p class="apply-alt">Or write directly to <a href="mailto:jdavidsen@ikk.aau.dk" data-goatcounter-click="email-about-en">jdavidsen@ikk.aau.dk</a>.</p>
     </form>
   </div>
@@ -115,6 +117,6 @@
     <p>Screenshots from a demo group with invented names and content. This site sets no cookies.</p>
   </div>
 </footer>
-<script src="../assets/apply.js?v=2026120601" defer></script>
+<script src="../assets/apply.js?v=2026121701" defer></script>
 </body>
 </html>

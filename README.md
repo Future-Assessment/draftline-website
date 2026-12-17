@@ -23,8 +23,8 @@ Give new links worth counting the same kind of name. Visit times etc. come from 
 
 Search engines: every page has an absolute `canonical`, `hreflang` links to both languages and `x-default` (the
 language chooser), and Open Graph tags with a 1200×630 preview image (`assets/img/og-da.jpg`, `og-en.jpg`).
-`sitemap.xml` lists the ten pages with their language alternates; GitHub Pages can't serve a robots.txt at the
-host root, so submit the sitemap in Google Search Console (a URL-prefix property for this address). Update
+`sitemap.xml` lists the ten pages with their language alternates; `robots.txt` at
+the root points to it; the sitemap can also be submitted in Google Search Console. Update
 `lastmod` in the sitemap when pages change.
 
 Caching: GitHub Pages lets browsers keep files for 10 minutes, so the pages load `site.css` and the scripts with

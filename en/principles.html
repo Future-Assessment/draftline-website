@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Principles · Draftline</title>
-<meta name="description" content="The decisions Draftline is built on: for supervision, not control; the same view for students and teacher; feedback, never assessment.">
+<meta name="description" content="The decisions Draftline is built on: for supervision, not control; the same talking points for students and teacher; feedback, never assessment.">
 <link rel="canonical" href="https://draftline.dk/en/principles.html">
 <link rel="alternate" hreflang="en" href="https://draftline.dk/en/principles.html">
 <link rel="alternate" hreflang="da" href="https://draftline.dk/da/principles.html">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Draftline">
 <meta property="og:url" content="https://draftline.dk/en/principles.html">
 <meta property="og:title" content="Principles · Draftline">
-<meta property="og:description" content="The decisions Draftline is built on: for supervision, not control; the same view for students and teacher; feedback, never assessment.">
+<meta property="og:description" content="The decisions Draftline is built on: for supervision, not control; the same talking points for students and teacher; feedback, never assessment.">
 <meta property="og:locale" content="en_GB">
 <meta property="og:locale:alternate" content="da_DK">
 <meta property="og:image" content="https://draftline.dk/assets/img/og-en.jpg">
@@ -21,7 +21,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/img/icon-192.png" type="image/png">
-<link rel="stylesheet" href="../assets/site.css?v=2026121101">
+<link rel="stylesheet" href="../assets/site.css?v=2026121701">
 <script src="../assets/theme.js?v=2026120107"></script>
 <!-- GoatCounter: page counts without cookies -->
 <script data-goatcounter="https://draftline.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -62,7 +62,7 @@
       <li><span class="n">3</span><b>About the group, not one student</b><span class="d">In a group, talking points are about the group and its text, never one student's activity. A breakdown per member is there when the conversation needs it, not as a league table.</span></li>
       <li><span class="n">4</span><b>Feedback, never assessment</b><span class="d">The AI gives feedback when a student asks. It does not grade, place work on a level or judge a learning objective as met.</span></li>
       <li><span class="n">5</span><b>No AI assesses the text</b><span class="d">Talking points, process indicators and the idea map are computed from what Draftline records, by fixed rules, not by AI. They count words and records, not meaning.</span></li>
-      <li><span class="n">6</span><b>The data stays where Draftline runs</b><span class="d">On the teacher's or student's computer or the institution's server. What goes elsewhere is what is sent to the AI when someone asks (nothing, with a local model).</span></li>
+      <li><span class="n">6</span><b>The data stays where Draftline runs</b><span class="d">On the teacher's or student's computer or the institution's server; with the web edition, on the web edition's server. What goes elsewhere is what is sent to the AI when someone asks (nothing, with a local model).</span></li>
     </ul>
   </div>
 </section>
@@ -78,7 +78,7 @@
       <div class="card"><span class="tag later">The AI never does this</span><h3>Assessment</h3><p>Places the work or a student on a scale: a grade, a level, a learning objective met or not, a ranking.</p></div>
     </div>
     <div class="prose" style="margin-top: 28px">
-      <p>Asked for a grade, the AI says briefly that it does not do that, and gives feedback instead. Asking is not a signal: no flag, no talking point, no count. In a group it may name writers to show where parts of the text meet or disagree, but it never judges a member's contribution or effort, and it does not get the process data.</p>
+      <p>Asked for a grade, the AI says briefly that it does not do that, and gives feedback instead. Asking is not a signal: no flag, no talking point, no count. In a group it may name writers to show where parts of the text meet or disagree, but it never judges a member's contribution or effort, and it does not get the process data. The supervisor can read the group's AI questions and answers under <em>Records</em> on the dashboard.</p>
     </div>
   </div>
 </section>
@@ -114,9 +114,11 @@
       </div>
       <div class="actions">
         <button class="button" type="submit">Send the enquiry</button>
-        <span class="apply-note">The button opens your own mail program with an e-mail to us, filled in with your answers. This site stores nothing.</span>
+        <button class="button ghost" id="apply-copy" type="button" hidden data-copied="Your answers are copied. Paste them into an e-mail to jdavidsen@ikk.aau.dk." data-failed="The answers could not be copied. Write directly to jdavidsen@ikk.aau.dk.">Copy the answers</button>
+        <span class="apply-note">The button opens your own mail program with an e-mail to us, filled in with your answers. If you use webmail, copy the answers instead. This site stores nothing.</span>
       </div>
-      <p id="apply-done" class="apply-done" hidden>Your mail program should now be open with the enquiry. If nothing happened, write directly to <a href="mailto:jdavidsen@ikk.aau.dk" data-goatcounter-click="email-principles-en">jdavidsen@ikk.aau.dk</a>.</p>
+      <p id="apply-done" class="apply-done" hidden>We asked your browser to open your mail program. The enquiry is only sent when you send that e-mail. If nothing opened, copy the answers and send them to <a href="mailto:jdavidsen@ikk.aau.dk" data-goatcounter-click="email-principles-en">jdavidsen@ikk.aau.dk</a>.</p>
+      <p id="apply-status" class="apply-status" role="status"></p>
       <p class="apply-alt">Or write directly to <a href="mailto:jdavidsen@ikk.aau.dk" data-goatcounter-click="email-principles-en">jdavidsen@ikk.aau.dk</a>.</p>
     </form>
   </div>
@@ -129,6 +131,6 @@
     <p>Screenshots from a demo group with invented names and content. This site sets no cookies.</p>
   </div>
 </footer>
-<script src="../assets/apply.js?v=2026120601" defer></script>
+<script src="../assets/apply.js?v=2026121701" defer></script>
 </body>
 </html>

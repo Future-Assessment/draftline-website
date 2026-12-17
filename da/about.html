@@ -21,7 +21,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/img/icon-192.png" type="image/png">
-<link rel="stylesheet" href="../assets/site.css?v=2026121101">
+<link rel="stylesheet" href="../assets/site.css?v=2026121701">
 <script src="../assets/theme.js?v=2026120107"></script>
 <!-- GoatCounter: page counts without cookies -->
 <script data-goatcounter="https://draftline.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -100,9 +100,11 @@
       </div>
       <div class="actions">
         <button class="button" type="submit">Send henvendelsen</button>
-        <span class="apply-note">Knappen åbner dit eget mailprogram med en mail til os, hvor dine svar er udfyldt. Siden gemmer intet.</span>
+        <button class="button ghost" id="apply-copy" type="button" hidden data-copied="Svarene er kopieret. Sæt dem ind i en mail til jdavidsen@ikk.aau.dk." data-failed="Svarene kunne ikke kopieres. Skriv direkte til jdavidsen@ikk.aau.dk.">Kopiér svarene</button>
+        <span class="apply-note">Knappen åbner dit eget mailprogram med en mail til os, hvor dine svar er udfyldt. Bruger du webmail, så kopiér svarene i stedet. Siden gemmer intet.</span>
       </div>
-      <p id="apply-done" class="apply-done" hidden>Dit mailprogram skulle nu være åbnet med henvendelsen. Sker der ikke noget, så skriv direkte til <a href="mailto:jdavidsen@ikk.aau.dk" data-goatcounter-click="email-about-da">jdavidsen@ikk.aau.dk</a>.</p>
+      <p id="apply-done" class="apply-done" hidden>Vi har bedt din browser om at åbne dit mailprogram. Henvendelsen er først sendt, når du sender mailen. Åbnede der ikke noget, så kopiér svarene, og send dem til <a href="mailto:jdavidsen@ikk.aau.dk" data-goatcounter-click="email-about-da">jdavidsen@ikk.aau.dk</a>.</p>
+      <p id="apply-status" class="apply-status" role="status"></p>
       <p class="apply-alt">Eller skriv direkte til <a href="mailto:jdavidsen@ikk.aau.dk" data-goatcounter-click="email-about-da">jdavidsen@ikk.aau.dk</a>.</p>
     </form>
   </div>
@@ -115,6 +117,6 @@
     <p>Skærmbilleder fra en demogruppe med opdigtede navne og indhold. Siden sætter ingen cookies.</p>
   </div>
 </footer>
-<script src="../assets/apply.js?v=2026120601" defer></script>
+<script src="../assets/apply.js?v=2026121701" defer></script>
 </body>
 </html>
