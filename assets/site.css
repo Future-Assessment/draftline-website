@@ -394,9 +394,10 @@ body.lightbox-open { overflow: hidden; }
 .type-toggle svg { width: 16px; height: 16px; }
 
 /* ------------------------------------------------------------------ The students' page */
-/* Group members in the diagrams: four colours that read on paper and in dark mode */
-:root { --m1: #2F63C6; --m2: #8C6511; --m3: #17785A; --m4: #A3306E; }
-:root[data-theme="dark"] { --m1: #86A9F0; --m2: #D9AE52; --m3: #5CC39C; --m4: #E585BA; }
+/* Group members in the diagrams: four colours that read on paper and in dark mode, kept away from the
+   yellow (pasted) and purple (AI) that Origin uses */
+:root { --m1: #2F63C6; --m2: #B8322A; --m3: #2E7D32; --m4: #0B7489; }
+:root[data-theme="dark"] { --m1: #86A9F0; --m2: #F08A7E; --m3: #7CC47F; --m4: #5BC8DD; }
 
 /* Diagrams drawn as SVG in the page (after the team's diagrams), so they follow the theme */
 .diagram { margin: 0; }
