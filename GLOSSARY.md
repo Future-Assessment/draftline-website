@@ -70,11 +70,8 @@ Someone who writes in Draftline. In Danish, *elev* in upper secondary (ungdomsud
 higher education; pages for both say "elever og studerende", and the teachers' pages use *elev* for short.
 
 **Writing alone** / **alene**:
-A student writing a text of their own and sharing it with a teacher through a feedback link.
+A student writing a text of their own: the document of an individual assignment, or one they started themselves.
 _Avoid_: individuel (in body text), solo
-
-**Feedback link** / **feedback-link**:
-The link a student writing alone gives the teacher, to open that one text in a browser and comment on it.
 
 ## A whole school
 
